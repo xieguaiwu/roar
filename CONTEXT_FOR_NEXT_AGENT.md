@@ -10,6 +10,8 @@
 
 ## 2026-09-13 (F-Droid submission)
 
+> 🔄 **审核第三轮已响应 + 复开**（2026-11-26）：10-26 MR !48688 被 stale-close（09-25 17:37 第三轮意见漏响应所致）；本 app 无自有 keystore（走 F-Droid 官方签名，binary/AllowedAPKSigningKeys 不适用），经用户裁定（方案 B）直接 reopen 并向 reviewer 说明；分支已基于上游最新 master 重建单 commit force push。跨仓细节 → `../FDROID_PORTFOLIO.md` §1.7。
+
 - **MR filed**: [fdroiddata !48688](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/48688)
   (branch `add-roar` on the fork, `metadata/com.xieguiawu.roar.yml`, category
   Keyboard & IME, v0.1.0/vc 1, arm64-only, NonFreeNet for the runtime HF model download).
