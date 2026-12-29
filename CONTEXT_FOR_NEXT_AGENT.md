@@ -3,6 +3,8 @@
 
 > 🔗 跨仓 F-Droid 申请总览（五 app MR 状态 / GitLab 基础设施 / 提交流程 / 教训索引）：`../FDROID_PORTFOLIO.md`——状态变更时与本文双向同步。
 
+> 🔄 **审核第三轮响应（2026-12-30）**：分支 rebase 到上游 master `b00f0a81`（元数据无需改动）；已再次说明「本 app 无自有签名 key，故无 binary/AllowedAPKSigningKeys 可填」，并提出可代建 keystore 签 Release APK 以满足 RB 要求。跨仓细节 → `../FDROID_PORTFOLIO.md` §1.8。
+
 > Handoff context for the next agentic worker. **Updated 2026-09-09**: vulnerability-audit
 > round (P0 IME Compose-host crash fix + download integrity hardening) and forced dark
 > theme. Earlier: 2026-08-28 MVP Tasks 1–5 + model-download P0 fix + multi-dialect
